@@ -1,10 +1,61 @@
-# Japan JEPX Day-Ahead Price Forecasting
+<div align="center">
+
+# Kairo · Japan JEPX Day-Ahead Price Forecasting
+
+**From regional price curves to traceable model evaluation**
 
 [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md)
 
-A research project for next-day electricity prices in Tokyo, Kansai and Kyushu, with 48 half-hour intervals per area. Current milestone: four model experiments and a bilingual Kairo platform, including its dark introduction, interactive charts, interval ledger, evaluation and data export.
+[Live website](https://atabey404.github.io/JEPX-Price-Forecasting/) · [Source code](https://github.com/atabey404/JEPX-Price-Forecasting) · [Run locally](#run-the-platform)
 
-[Open Kairo](https://atabey404.github.io/JEPX-Price-Forecasting/) · [Complete data archives](https://github.com/atabey404/JEPX-Price-Forecasting/releases/tag/v0.2.0-data-20261105) · [All artifact checksums](docs/ARTIFACTS.json)
+JEPX · Day-ahead electricity prices · Time series · Power market research
+
+</div>
+
+## Overview
+
+Kairo is a day-ahead electricity price research platform for Tokyo, Kansai and Kyushu, with 48 half-hour delivery intervals per area and day. It brings retained forecasts, published prices, simple baselines, error evaluation and exports into one workspace, from the daily outlook down to an individual interval.
+
+The website is **publicly hosted on GitHub Pages and requires no login**. Its interface supports Japanese and English; Chinese, English and Japanese READMEs are maintained separately. Complete data snapshots and research code are public in this repository.
+
+## Interface and walkthroughs
+
+### Workspace overview
+
+![Kairo workspace with area, date and candidate controls, 48-slot curves and regional comparison](docs/media/overview.png)
+
+Choose an area and delivery date, inspect average, peak and minimum forecast prices, then compare the full curve and regional outlooks. Dates without a retained published result stay pending and receive no accuracy score.
+
+> These GIFs use screenshot frames from actual interactions with the public site and its **retained research data**, not simulated prices. Media were captured on 26 November 2026; the displayed dataset remains the 10 November snapshot. The walkthroughs demonstrate functionality, not live prices, automatic refresh or validated model stability.
+
+### Introduction and platform workflow
+
+![Kairo introduction: regional preview, scroll-driven focus and data-to-evaluation workflow](docs/media/platform-introduction.gif)
+
+The dark introduction combines a regional preview with the market data → price forecast → verification workflow. The entrance at the bottom opens the workspace.
+
+### Areas, dates and forecast curves
+
+![Kairo forecast navigation across Tokyo, Kansai, Kyushu, delivery dates and model candidates](docs/media/forecast-navigation.gif)
+
+Price cards and curves update together when the area, delivery date or candidate changes. Where results are available, compare published prices with the forecast and previous-day baseline. Original and research-variant records remain separate.
+
+### Model evidence and interface languages
+
+![Kairo evaluation: prospective versus historical evidence, area selection and English/Japanese switching](docs/media/model-evaluation.gif)
+
+Compare MAE, RMSE, bias and baseline differences on a consistent scope. Historical research remains separate from forecasts issued before the auction. Switching between English and Japanese preserves the current view.
+
+## Four workspace pages
+
+| Page | Purpose | Suggested action |
+| --- | --- | --- |
+| Overview | Daily price outlook and regional comparison | Select area, delivery date and candidate; check result status |
+| Forecast explorer | Inspect 48 half-hour prices and errors | Explore curves, open interval details and export CSV |
+| Model evaluation | Compare models and simple baselines on common samples | Choose historical/prospective scope and dates; check coverage |
+| Data & exports | Trace sources, inspect records and add published outcomes | Review provenance and import a template into browser-local storage |
+
+[Complete original data](https://github.com/atabey404/JEPX-Price-Forecasting/releases/tag/v0.2.0-data-20261105) · [All artifact checksums](docs/ARTIFACTS.json)
 
 ## Current evidence — 10 November 2026
 
