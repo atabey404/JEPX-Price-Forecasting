@@ -1,0 +1,20 @@
+{
+  "scored_at_utc": "2026-12-03T08:40:05.778460+00:00",
+  "scored_at_jst": "2026-12-03T17:40:05.778460+09:00",
+  "outcome_file_sha256": "ac00f021d3dfa35d9d6707dfa880487cc7970db4ddeb4f199f54f61dc027359d",
+  "outcome_receipt_file": "docs/price_receipt_20261203T083820Z.json",
+  "forecast_ids": [
+    "forward_20261112_20261110T022030Z"
+  ],
+  "prediction_files_modified": false,
+  "paired_samples_per_area": 48,
+  "scores_file": "data/processed/forward_scores_20261203T084005Z.csv",
+  "scores_sha256": "44dc33c797a6d9a85301b5beeefd67b6ef623adf59964c6138355d14b3a9a1de",
+  "paired_file": "data/processed/forward_scores_20261203T084005Z_paired.csv",
+  "paired_sha256": "7b39f6d784e1937425e738518fabf5989245fd1da3d4f4eeb97d53f2c9e4eca5",
+  "excluded_already_scored": {
+    "forward_20261111_20261109T080953Z": [
+      "docs/forward_scores_20261110T022002Z.json"
+    ]
+  }
+}

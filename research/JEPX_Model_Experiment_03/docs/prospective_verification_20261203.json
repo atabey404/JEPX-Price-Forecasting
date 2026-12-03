@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "checked_at_jst": "2026-12-03T17:42:28.120271+09:00",
+  "old_registry_prefix_preserved": true,
+  "old_forecast_hashes_unchanged": true,
+  "frozen_model_and_source_unchanged": true,
+  "new_rows": 144,
+  "issue_strictly_before_cutoff": true,
+  "target_outcomes_absent": true,
+  "training_rows_per_area": 4032,
+  "replay": [
+    {
+      "area": "Tokyo",
+      "slots": 48,
+      "stored_model_and_refit_match": true,
+      "baseline_matches_retained_D_minus_1": true
+    },
+    {
+      "area": "Kansai",
+      "slots": 48,
+      "stored_model_and_refit_match": true,
+      "baseline_matches_retained_D_minus_1": true
+    },
+    {
+      "area": "Kyushu",
+      "slots": 48,
+      "stored_model_and_refit_match": true,
+      "baseline_matches_retained_D_minus_1": true
+    }
+  ],
+  "score_comparison_same_48_samples": true,
+  "previously_scored_20261111_not_rescored": true,
+  "prior_official_snapshot_revised_rows": {
+    "Tokyo": 0,
+    "Kansai": 0,
+    "Kyushu": 0
+  },
+  "skipped_unissued_delivery_dates": [
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+  ],
+  "completed_core_prospective_delivery_days": 2,
+  "pending_core_delivery_date": "2026-12-05",
+  "website_files_unchanged": true
+}
